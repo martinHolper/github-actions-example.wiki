@@ -8,6 +8,7 @@
 [https://github.com/spring-projects/spring-data-relational/tree/main/spring-data-jdbc](https://github.com/spring-projects/spring-data-relational/tree/main/spring-data-jdbc)
 1. SpringTips Josh Long Vid: [https://www.youtube.com/watch?v=srBYXhhLVV4](https://www.youtube.com/watch?v=srBYXhhLVV4)
 1. 1. Open: records
+Deep Dive with Java Records with Jason Young [https://www.youtube.com/watch?v=eC5X0NEZ8hE](https://www.youtube.com/watch?v=eC5X0NEZ8hE)
 1. 2. Open: Spring I/O Vid Jens Schauder: [https://www.youtube.com/watch?v=WYa9n0F4CRM](https://www.youtube.com/watch?v=WYa9n0F4CRM)
 Slides: [https://2024.springio.net/slides/migrating-from-spring-data-jpa-to-spring-data-jdbc-springio24.pdf](https://2024.springio.net/slides/migrating-from-spring-data-jpa-to-spring-data-jdbc-springio24.pdf)
 Read Jens Schauder Introduction [https://spring.io/blog/2018/09/17/introducing-spring-data-jdbc](https://spring.io/blog/2018/09/17/introducing-spring-data-jdbc)
